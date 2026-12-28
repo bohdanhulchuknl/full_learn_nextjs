@@ -10,10 +10,10 @@ Single source of truth for Next.js Mastery Lab.
 |---|---|
 | Current Phase | Phase 01 |
 | Current Lab | L01 |
-| Current Status | not-started |
+| Current Status | needs-work |
 | Last Passed Lab | None |
-| Next Action | Почати урок L01 зі Study Coach |
-| Last Review | None |
+| Next Action | Уточнити пояснення commit/push у нотатках L01 і подати на повторний review |
+| Last Review | 2026-12-28 |
 | Total Labs Passed | 0 |
 | Overall Progress | 0/63 |
 
@@ -41,7 +41,7 @@ Single source of truth for Next.js Mastery Lab.
 
 | ID | Status | Score | Commit | Last Review | Notes |
 |---|---|---:|---|---|---|
-| L01 | not-started | — | — | - | |
+| L01 | needs-work | 82 | 09e6663 | 2026-12-28 | Пояснення commit/push неточне; див. `reviews/L01-review.md`. Докази доповнено в 8b00540. |
 | L02 | not-started | — | — | - | |
 | L03 | not-started | — | — | - | |
 | L04 | not-started | — | — | - | |
