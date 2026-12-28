@@ -1,38 +1,63 @@
 # Next.js Mastery Lab
 
-Персональна manual-first програма навчання Next.js і розробки production-ready SaaS.
+Персональне manual-first середовище навчання Next.js і розробки production-ready SaaS.
 
-## Як працювати з агентами
+## Як навчатися
 
 1. Відкрий репозиторій у VS Code та обери Copilot harness.
-2. У Chat вибери агента **Study Coach** і напиши: `Починаємо навчання`.
-3. Coach прочитає `MASTER-ROADMAP.md` і `LEARNING-PROGRESS.md`, призначить одну наступну лабораторну та пояснить, як розпочати.
-4. Реалізуй завдання самостійно. Якщо застряг — попроси Coach про одну підказку, не про готове рішення.
-5. Коли вважаєш лабораторну готовою, вибери **Lab Reviewer** і попроси перевірити її. Додай результати тестів, вимірювання, пояснення або інші потрібні докази.
-6. Після проходження перевірки сам онови `LEARNING-PROGRESS.md` і створи Git commit для лабораторної.
-7. Попроси Coach видати наступну лабораторну. Він має орієнтуватися на progress-файл, а не перескакувати через незавершені теми.
+2. Обери агента **Study Coach** і почни з наступної лабораторної за roadmap.
+3. Пройди урок: контекст і теорія, приклади, best practices та коротка перевірка розуміння.
+4. Самостійно реалізуй лабораторну; проси Coach про поступові підказки, коли застряг.
+5. Коли робота готова, створи власний Git commit і звернися до **Lab Reviewer**.
+6. Reviewer перевірить реалізацію та докази, запустить доступні перевірки, перевірить Git і поставить контрольні питання.
+7. Після завершення review Lab Reviewer оновить `LEARNING-PROGRESS.md`, `LEARNING-LOG.md` і звіт `reviews/LXX-review.md`.
+8. Повернися до Study Coach. Він прочитає progress-файл і продовжить із наступної лабораторної лише після `passed`.
 
-Приклади запитів:
+Студент відповідає за власний код, Git commits і пояснення рішень. Study Coach відповідає за викладання; Lab Reviewer — за оцінювання та облік перевірених результатів. Агент не може оголосити роботу пройденою без перевірки.
 
-- `Починаємо навчання. Признач мені перше завдання за roadmap.`
-- `Я застряг на L01. Дай одну концептуальну підказку, без команд і готового рішення.`
-- `Перевір L01 за рубрикою. Не редагуй файли. Ось мої докази: ...`
-- `Я пройшов перевірку L01 і закомітив роботу. Який наступний крок?`
+## Приклади запитів
+
+- `Починаємо навчання. Проведи урок для наступної лабораторної.`
+- `Я застряг. Я спробував ... і отримав ... Дай одну концептуальну підказку без готового рішення.`
+- `Перевір L01 за roadmap, запусти доступні перевірки, оціни знання і онови журнал після завершення review.`
 
 ## Принципи
 
-- Код лабораторних пишеш ти; агент навчає, ставить запитання та перевіряє докази.
-- Рішення не зараховується лише тому, що воно компілюється.
-- Для критичних тем, архітектурних рішень, performance та production потрібні докази, зазначені в roadmap.
-- Оцінка й висновок мають спиратися на доступний код, запуски тестів, вимірювання та твої пояснення. Агент не повинен вигадувати результати.
-- Прогрес і проходження підтверджуєш ти; агент не змінює статуси й не створює commits.
+- Код лабораторних пише студент; рішення не зараховується лише тому, що воно компілюється.
+- Прогрес спирається на код, фактичні перевірки, Git, обов'язкові артефакти та відповіді студента.
+- Reviewer ніколи не вигадує результати й не виправляє код за студента.
+- Критичні теми, архітектура, performance та production вимагають доказів, зазначених у roadmap.
 
 ## Навчальна карта
 
-- [MASTER-ROADMAP.md](./MASTER-ROADMAP.md) — порядок усіх 63 лабораторних, результати та контрольні точки.
+- [MASTER-ROADMAP.md](./MASTER-ROADMAP.md) — порядок усіх 63 лабораторних, результати та критерії.
 - [LEARNING-PROGRESS.md](./LEARNING-PROGRESS.md) — єдине джерело поточного прогресу.
-- [LAB-TEMPLATE.md](./LAB-TEMPLATE.md) — структура матеріалів кожної лабораторної.
-- [L01 — Development Environment](./labs/phase-01-foundation/L01-development-environment/README.md) — перше завдання.
+- [LEARNING-LOG.md](./LEARNING-LOG.md) — історичний журнал review-спроб.
+- [LAB-TEMPLATE.md](./LAB-TEMPLATE.md) — нотатки та докази студента.
+- [curriculum/](./curriculum/) — навчальні уроки, що готуються поступово.
+- [L01 — Development Environment](./labs/phase-01-foundation/L01-development-environment/README.md) — перша практична лабораторна.
+
+## Copilot Customizations
+
+- Workspace agents: `.github/agents/`.
+- Copilot workspace Agent Skills: `.github/skills/<skill-name>/SKILL.md`.
+- Інструкції для спільних правил: `.github/copilot-instructions.md`.
+- [Custom agents in VS Code](https://code.visualstudio.com/docs/agent-customization/custom-agents) та [Agent Skills in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) — формат і підтримувані можливості.
+
+Цей репозиторій використовує власні методологічні Skills. Сторонні Skills додавай лише після перевірки їхнього видавця, вмісту та сумісності; вони не є передумовою для навчання.
+
+### Встановлені проектні Skills
+
+| Група | Skills |
+|---|---|
+| Навчання | teaching-methodology, nextjs-technical-tutor, lab-review, learning-progress, technical-research |
+| React / Next.js | vercel-react-best-practices, vercel-composition-patterns, web-design-guidelines, nextjs, next-cache-components-adoption, next-cache-components-optimizer, next-bundle-optimizer |
+| Testing / UI | react, webapp-testing |
+| Database | prisma-orm-setup, prisma-client-api, postgresql-best-practices |
+| Infrastructure | docker, github-actions, gha-security-review |
+| Security | security-review |
+
+Canonical Skill location for GitHub Copilot in VS Code: `.github/skills/`. `.agents/skills/` and `skills-lock.json` зберігаються для сумісності та відтворюваного встановлення Skills CLI. Пакети з автоматичною security-анутацією мають пройти ручну перевірку перед використанням скриптів.
 
 ## Темп
 
@@ -40,4 +65,4 @@
 
 ## Робоча область
 
-Папка `examples/` містить зображення-довідки. Використовуй їх як візуальний контекст, але не вважай їх специфікацією чи навчальним джерелом без перевірки. Для технічних фактів віддавай перевагу актуальній офіційній документації.
+Папка `examples/` містить зображення-довідки. Використовуй їх як візуальний контекст, але не вважай специфікацією чи навчальним джерелом без перевірки. Для технічних фактів віддавай перевагу актуальній офіційній документації.

@@ -6,6 +6,8 @@
 
 ## Офіційні джерела
 
+Навчальний урок: [L01 — Development Environment](../../../curriculum/phase-01-foundation/L01-development-environment.md).
+
 - [Node.js — Download](https://nodejs.org/en/download)
 - [pnpm — Installation](https://pnpm.io/installation)
 - [Git — Documentation](https://git-scm.com/doc)

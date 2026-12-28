@@ -1,0 +1,133 @@
+{
+  "skills": {
+    "docker": {
+      "commit": "f0b07716f481157609f1e3efde9f678d9911c87a",
+      "computedHash": "f3335d4561cab633c14384222ea1840a0219283693bb2fdad19182a94155266b",
+      "installMode": "copy",
+      "skillPath": "skills/docker/SKILL.md",
+      "source": "yldgio/codereview-skills",
+      "sourceType": "github"
+    },
+    "gha-security-review": {
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
+      "computedHash": "55217a9dbdeea8e6b0a697452f17c8a061cb3a4a6afb419752e229230b9bae99",
+      "installMode": "copy",
+      "skillPath": "skills/gha-security-review/SKILL.md",
+      "source": "getsentry/skills",
+      "sourceType": "github"
+    },
+    "github-actions": {
+      "commit": "f0b07716f481157609f1e3efde9f678d9911c87a",
+      "computedHash": "488441e0d1bb2af30001d71fa8a3435bc1b90f9ee45a3e859f8232e405caa36b",
+      "installMode": "copy",
+      "skillPath": "skills/github-actions/SKILL.md",
+      "source": "yldgio/codereview-skills",
+      "sourceType": "github"
+    },
+    "next-bundle-optimizer": {
+      "commit": "1bc2bff8513181360ad68bb8671cb8807c3a6d62",
+      "computedHash": "2533bd0b0834f4e7ea1c31999d82c19b6ed6fb5ae50eead35e0348b55555e7a8",
+      "installMode": "copy",
+      "skillPath": "skills/next-bundle-optimizer/SKILL.md",
+      "source": "vercel/next.js",
+      "sourceType": "github"
+    },
+    "next-cache-components-adoption": {
+      "commit": "1bc2bff8513181360ad68bb8671cb8807c3a6d62",
+      "computedHash": "faf158a901777faa978d0999ee785a6579ee22eea2f43447962d0b53ff183b14",
+      "installMode": "copy",
+      "skillPath": "skills/next-cache-components-adoption/SKILL.md",
+      "source": "vercel/next.js",
+      "sourceType": "github"
+    },
+    "next-cache-components-optimizer": {
+      "commit": "1bc2bff8513181360ad68bb8671cb8807c3a6d62",
+      "computedHash": "fb37bb1709345039ee9e172ad97df5e80d49c6066f57ba00fb80e660fac3a85f",
+      "installMode": "copy",
+      "skillPath": "skills/next-cache-components-optimizer/SKILL.md",
+      "source": "vercel/next.js",
+      "sourceType": "github"
+    },
+    "nextjs": {
+      "commit": "f0b07716f481157609f1e3efde9f678d9911c87a",
+      "computedHash": "47ef7d64c05faa04c5df38bd008337ea09c6c71c5cbf8d72ab957b52f3562c9f",
+      "installMode": "copy",
+      "skillPath": "skills/nextjs/SKILL.md",
+      "source": "yldgio/codereview-skills",
+      "sourceType": "github"
+    },
+    "postgresql-best-practices": {
+      "commit": "b10cde4de34568635468280fe3ac6ce4ba9f50e2",
+      "computedHash": "4b4a87152b2ab4cc4d9f7725f14c1d745646d14431971316e9858cfea4c4eb62",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/postgresql-best-practices/SKILL.md",
+      "source": "microsoft/postgres-skills",
+      "sourceType": "github"
+    },
+    "prisma-client-api": {
+      "commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "computedHash": "74f1588304b61af83b53ab51f6cf3b53b1661fdbdc5f38e7e2c6d0fc354c6e61",
+      "installMode": "copy",
+      "skillPath": "prisma-client-api/SKILL.md",
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-orm-setup": {
+      "commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "computedHash": "9bdebd1700fb4b80d59d2fb4d5d64f3e8e4e12a96b218fa098a1c246f5b0d62b",
+      "installMode": "copy",
+      "skillPath": "prisma-orm-setup/SKILL.md",
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "react": {
+      "commit": "f0b07716f481157609f1e3efde9f678d9911c87a",
+      "computedHash": "01306321d8347c17e58f741f5a2238a20061f7c3f9ca78b976eeb1e3052d2782",
+      "installMode": "copy",
+      "skillPath": "skills/react/SKILL.md",
+      "source": "yldgio/codereview-skills",
+      "sourceType": "github"
+    },
+    "security-review": {
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
+      "computedHash": "4af8c6b37142b46cbbca40d5f5e6c505699b8785486a7306faf1b79dcce7ff47",
+      "installMode": "copy",
+      "skillPath": "skills/security-review/SKILL.md",
+      "source": "getsentry/skills",
+      "sourceType": "github"
+    },
+    "vercel-composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "b65525acaa709f7565aefd21d5def822cb4169cb1e78cd0e4fef630f084ff088",
+      "installMode": "copy",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "installMode": "copy",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "webapp-testing": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "48cd9a742a59250edec6db89cf081ef5465f365e2133f6d6c5e29c380b754b7d",
+      "installMode": "copy",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
