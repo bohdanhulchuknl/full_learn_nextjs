@@ -9,13 +9,13 @@ Single source of truth for Next.js Mastery Lab.
 | Field | Value |
 |---|---|
 | Current Phase | Phase 01 |
-| Current Lab | L01 |
-| Current Status | needs-work |
-| Last Passed Lab | None |
-| Next Action | Уточнити пояснення commit/push у нотатках L01 і подати на повторний review |
+| Current Lab | L02 |
+| Current Status | not-started |
+| Last Passed Lab | L01 |
+| Next Action | Почати L02 — TypeScript Fundamentals зі Study Coach |
 | Last Review | 2026-12-28 |
-| Total Labs Passed | 0 |
-| Overall Progress | 0/63 |
+| Total Labs Passed | 1 |
+| Overall Progress | 1/63 |
 
 ## Status Definitions
 
@@ -41,7 +41,7 @@ Single source of truth for Next.js Mastery Lab.
 
 | ID | Status | Score | Commit | Last Review | Notes |
 |---|---|---:|---|---|---|
-| L01 | needs-work | 82 | 09e6663 | 2026-12-28 | Пояснення commit/push неточне; див. `reviews/L01-review.md`. Докази доповнено в 8b00540. |
+| L01 | passed | 92 | 0bce132 | 2026-12-28 | Повторний review пройдено; перевірено виправлені пояснення й докази. Див. `reviews/L01-review.md`. |
 | L02 | not-started | — | — | - | |
 | L03 | not-started | — | — | - | |
 | L04 | not-started | — | — | - | |

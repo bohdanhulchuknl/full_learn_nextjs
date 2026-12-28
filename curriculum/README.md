@@ -13,3 +13,4 @@ Use [`_lesson-template.md`](./_lesson-template.md) when preparing the next lesso
 ## Prepared lessons
 
 - [L01 — Development Environment](./phase-01-foundation/L01-development-environment.md)
+- [L02 — TypeScript Fundamentals](./phase-01-foundation/L02-typescript-fundamentals.md)
