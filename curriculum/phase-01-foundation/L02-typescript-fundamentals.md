@@ -214,6 +214,8 @@ Official TypeScript documentation distinguishes compile-time checking from runti
 
 Answer the questions before starting implementation. Then wait for the first practical step.
 
+Record the student's answers and any coach clarification in the knowledge-check section of the L02 notes as they are given. The student does not need to re-enter answers already provided in chat.
+
 ## Practical handoff
 
 Complete the L02 tasks in [the laboratory README](../../labs/phase-01-foundation/L02-typescript-fundamentals/README.md). Write the implementation yourself, run the available compiler/check command, record the evidence, and create a Git commit for L02.

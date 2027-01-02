@@ -45,6 +45,7 @@ Compare meaningful approaches and trade-offs.
 ## Knowledge questions
 
 Prepare 2–4 focused questions for the Study Coach to ask before practice.
+As the student answers, the Study Coach records each response in the active lab's notes, separating student answers from coach feedback. Do not ask the student to copy answers from the conversation into the notes.
 
 ## Practical experiments
 
